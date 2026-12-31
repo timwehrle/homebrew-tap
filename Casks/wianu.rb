@@ -1,6 +1,6 @@
 cask "wianu" do
-  version "1.10.3"
-  sha256 "b2a295f02f6a1de2c2697c88021061ede4de6ee956408b3c0a549ea2e70eeff2"
+  version "1.11.0"
+  sha256 "330acc3553954ed29b59da86ba22847ee1a1d87bb6c87d3e61a46e149bc6e135"
 
   url "https://github.com/timwehrle/wianu/releases/download/v#{version}/Wianu-#{version}.dmg"
   name "Wianu"
