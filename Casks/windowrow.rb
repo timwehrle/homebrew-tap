@@ -1,6 +1,6 @@
 cask "windowrow" do
-  version "0.1.0"
-  sha256 "8f0285d87946eddfacbced62050d21abebd78d8b170ee82689caa2977d6506a3"
+  version "0.1.1"
+  sha256 "283fd433b0aaf938e5fa0bdabea38d2a242d131563fab718c1f8e3c84cf4987f"
 
   url "https://github.com/timwehrle/WindowRow/releases/download/v#{version}/WindowRow-#{version}.dmg"
   name "Window Row"
@@ -10,5 +10,5 @@ cask "windowrow" do
   auto_updates true
   depends_on macos: ">= :sequoia"
 
-  app "WindowRow.app"
+  app "Window Row.app"
 end
