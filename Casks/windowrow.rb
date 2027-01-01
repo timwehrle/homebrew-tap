@@ -1,6 +1,6 @@
 cask "windowrow" do
-  version "0.1.1"
-  sha256 "283fd433b0aaf938e5fa0bdabea38d2a242d131563fab718c1f8e3c84cf4987f"
+  version "0.2.0"
+  sha256 "c9bdb1c5f0fe3ac6e85ab4851fc491de907162f080e47237c59af8b053edc31b"
 
   url "https://github.com/timwehrle/WindowRow/releases/download/v#{version}/WindowRow-#{version}.dmg"
   name "Window Row"
